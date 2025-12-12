@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "discord-rpc-custom"
+version = "0.1.0"
+description = "Config-driven Discord Rich Presence (fully customizable)"
+readme = "README.md"
+authors = [{name = "seungjun"}]
+license = {file = "LICENSE"}
+requires-python = ">=3.8"
+dependencies = [
+  "pypresence>=4.3.0",
+]
+keywords = ["discord", "rich presence", "rpc", "config", "cli"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.8",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Environment :: Console",
+  "Operating System :: OS Independent",
+]
+
+[project.scripts]
+drpc = "discord_rpc_custom.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
